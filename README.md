@@ -1,4 +1,3 @@
-# project_documentation
 # PROJECT DOCUMENTATION
 
 ## Project Title
